@@ -9,3 +9,24 @@
  ✓ Starting...
  ✓ Ready in 1522ms
  ○ Compiling /_not-found ...
+ ✓ Compiled / in 1708ms (1429 modules)
+ GET /_next/static/chunks/webpack.js 404 in 1883ms
+ GET / 200 in 1456ms
+ GET / 200 in 11ms
+ GET / 200 in 16ms
+ GET /.well-known/appspecific/com.chrome.devtools.json 404 in 12ms
+ GET / 200 in 17ms
+ GET / 200 in 11ms
+ GET / 200 in 10ms
+ GET / 200 in 16ms
+ GET / 200 in 12ms
+ GET / 200 in 9ms
+ GET / 200 in 11ms
+ GET / 200 in 9ms
+ GET / 200 in 9ms
+ GET / 200 in 12ms
+ GET / 200 in 16ms
+ GET / 200 in 15ms
+ GET / 200 in 15ms
+ GET / 200 in 8ms
+ GET / 200 in 8ms

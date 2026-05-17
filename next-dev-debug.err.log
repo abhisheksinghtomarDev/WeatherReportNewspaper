@@ -1,0 +1,2 @@
+ ⨯ ./node_modules/next/dist/client/app-next-dev.js
+TypeError: (0 , _swc.getBindingsSync) is not a function
